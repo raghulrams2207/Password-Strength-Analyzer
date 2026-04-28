@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Cyber Password Analyzer</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="card">
+        <h1>🔐 Cyber Password Analyzer</h1>
+
+        <div class="input-group">
+            <input type="password" id="password" placeholder="Enter secure password" oninput="checkPassword()">
+            <span onclick="togglePassword()">👁</span>
+        </div>
+
+        <div class="meter">
+            <div id="strength-bar"></div>
+        </div>
+
+        <h2 id="result"></h2>
+        <p id="crack-time"></p>
+
+        <ul id="feedback"></ul>
+
+        <div class="suggestion-box">
+            <p id="suggestion"></p>
+        </div>
+    </div>
+</div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
